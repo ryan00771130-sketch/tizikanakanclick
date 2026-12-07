@@ -1,0 +1,1237 @@
+[
+  {
+    "slug": "shenxingjiasu",
+    "name": "神行加速",
+    "affUrl": "https://wuhan01.shenxingaff.com/#/?code=WUQMrgI8",
+    "coupon": "sx0077",
+    "couponNote": "8 折优惠券（年付特惠版除外）",
+    "iosCode": "sxjs",
+    "minMonthly": "¥19.88 / 月（100GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "¥99.00（100GB 不限时）",
+    "lineType": "品牌资料显示：跨境专线与中转混合",
+    "deviceLimit": "待核验（以官网结算页为准）",
+    "resetRule": "每 30 天刷新 / 支持重置包",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "神行加速提供 ¥96/年（60GB/月）入门年付包、¥19.88/月起周期套餐及 100GB~555GB 三档不限时流量包，支持 8 折优惠码 sx0077。",
+    "notFor": "不适合需要免费试用或明确承诺无条件退款的用户。",
+    "plans": [
+      {
+        "name": "神行-年付特惠版",
+        "traffic": "60GB / 月（每30天刷新）",
+        "price": "仅年付 ¥96.00 / 年（约 ¥8/月）",
+        "resetPack": "重置包 ¥10.00",
+        "discountEligible": false
+      },
+      {
+        "name": "神行·性价比包",
+        "traffic": "100GB / 月",
+        "price": "月付 ¥19.88｜季付 ¥53.88｜半年 ¥101.88｜年付 ¥190.88",
+        "resetPack": "重置包 ¥9.88",
+        "discountEligible": true
+      },
+      {
+        "name": "神行·基础包",
+        "traffic": "150GB / 月",
+        "price": "月付 ¥24.88｜季付 ¥67.88｜半年 ¥126.88｜年付 ¥238.88",
+        "resetPack": "重置包 ¥12.00",
+        "discountEligible": true
+      },
+      {
+        "name": "神行·进阶包",
+        "traffic": "300GB / 月",
+        "price": "月付 ¥38.88｜季付 ¥104.88｜半年 ¥198.88｜年付 ¥373.88",
+        "resetPack": "重置包 ¥20.00",
+        "discountEligible": true
+      },
+      {
+        "name": "神行·尊享包",
+        "traffic": "666GB / 月",
+        "price": "月付 ¥68.88｜季付 ¥185.88｜半年 ¥351.88｜年付 ¥661.88",
+        "resetPack": "重置包 ¥33.00",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "神行·不限时小包",
+        "traffic": "100GB 总量",
+        "price": "¥99.00",
+        "unitPrice": "¥0.99 / GB",
+        "rule": "一次购买，流量不限使用期限"
+      },
+      {
+        "name": "神行·不限时大包",
+        "traffic": "333GB 总量",
+        "price": "¥298.00",
+        "unitPrice": "¥0.89 / GB",
+        "rule": "一次购买，流量不限使用期限"
+      },
+      {
+        "name": "神行·不限时至尊包",
+        "traffic": "555GB 总量",
+        "price": "¥489.00",
+        "unitPrice": "¥0.88 / GB",
+        "rule": "一次购买，流量不限使用期限"
+      }
+    ],
+    "positioning": "全能均衡型 · 年付¥96起 + 三档不限时包 + 明确重置包定价",
+    "highlights": [
+      "性价比包使用 8 折券 sx0077 后月付约 ¥15.90（100GB）",
+      "少见地公开了每档套餐的流量重置包价格（¥9.88~¥33.00）",
+      "不限时流量包覆盖 100GB/333GB/555GB，大包单价低至 ¥0.88/GB"
+    ],
+    "caveats": [
+      "¥96/年的年付特惠版不参与 8 折优惠",
+      "未公开具体并发设备数上限，下单前需在官网结算页核对"
+    ],
+    "customFaq": [
+      {
+        "q": "神行加速的重置包怎么买划算？",
+        "a": "如果当月提前用完流量，100GB 性价比包重置一次仅需 ¥9.88，比直接升级高阶套餐更灵活。"
+      },
+      {
+        "q": "神行加速的不限时小包和大包怎么选？",
+        "a": "轻度备用选 ¥99/100GB；如果长期作为主力备用，¥489/555GB 至尊包折合 ¥0.88/GB 更划算。"
+      }
+    ]
+  },
+  {
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "affUrl": "https://fugui0077.dalaoyunaff.com/#/?code=Wpfk4XD5",
+    "coupon": "dly88",
+    "couponNote": "8 折优惠券（限月付）",
+    "iosCode": "dly",
+    "minMonthly": "¥19.99 / 月（100GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "¥268.00（200GB 不限时）",
+    "lineType": "品牌资料显示：多线中转与专线",
+    "deviceLimit": "待核验（以官网结算页为准）",
+    "resetRule": "每 30 天重置",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "大佬云提供 ¥96/年活动包（60GB/月）、¥19.99/月起财云福利版及 200GB/500GB 两档不限时包，月付可使用 8 折券 dly88。",
+    "notFor": "不适合希望在季付或年付上叠加 dly88 折扣的用户（该券限月付）。",
+    "plans": [
+      {
+        "name": "年付活动包",
+        "traffic": "60GB / 月（每30天重置）",
+        "price": "仅年付 ¥96.00 / 年（约 ¥8/月）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "财云·福利版",
+        "traffic": "100GB / 月",
+        "price": "月付 ¥19.99｜季付 ¥53.99｜半年 ¥99.99｜年付 ¥188.99",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "初云·进阶版",
+        "traffic": "150GB / 月（每30天重置）",
+        "price": "月付 ¥25.00｜季付 ¥68.00｜半年 ¥128.00｜年付 ¥238.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "凌云·基础版",
+        "traffic": "300GB / 月（每30天重置）",
+        "price": "月付 ¥43.00｜季付 ¥123.00｜半年 ¥228.00｜年付 ¥408.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "御云·高级版",
+        "traffic": "600GB / 月（每30天重置）",
+        "price": "月付 ¥73.00｜季付 ¥210.00｜半年 ¥388.00｜年付 ¥696.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "闲云·随心包",
+        "traffic": "200GB 总量",
+        "price": "¥268.00",
+        "unitPrice": "¥1.34 / GB",
+        "rule": "不限时，用完即止"
+      },
+      {
+        "name": "悠云·长享包",
+        "traffic": "500GB 总量",
+        "price": "¥498.00",
+        "unitPrice": "¥1.00 / GB",
+        "rule": "不限时，用完即止"
+      }
+    ],
+    "positioning": "月付折后低门槛 · 财云福利版 8 折后 ¥15.99/月",
+    "highlights": [
+      "使用月付 8 折券 dly88 后，100GB 财云福利版首月仅约 ¥15.99",
+      "支持 200GB（¥268）与 500GB（¥498）两档不限时流量包",
+      "iOS 端提供专属识别码 dly 便于快速定位"
+    ],
+    "caveats": [
+      "优惠券 dly88 明确限定仅限月付使用，季付/半年/年付不可叠加",
+      "200GB 随心包单价约 ¥1.34/GB，高于同档位竞品"
+    ],
+    "customFaq": [
+      {
+        "q": "大佬云优惠码 dly88 可以用在年付上吗？",
+        "a": "不可以，dly88 仅限月付套餐使用；如需低价年付可直接选择 ¥96/年的年付活动包（60GB/月）。"
+      },
+      {
+        "q": "大佬云的 500GB 悠云包会过期吗？",
+        "a": "不会，悠云·长享包为一次性不限时流量包，用完即止。"
+      }
+    ]
+  },
+  {
+    "slug": "huanquti",
+    "name": "环球梯",
+    "affUrl": "https://fugui0077.huanqiutiaff.com/#/?code=rJyQn4xG",
+    "coupon": "HQ66",
+    "couponNote": "8 折优惠券",
+    "iosCode": "hqt",
+    "minMonthly": "¥19.00 / 月（110GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "¥39.00（30GB 永久有效）",
+    "lineType": "品牌资料显示：多节点全球加速",
+    "deviceLimit": "待核验（以官网结算页为准）",
+    "resetRule": "按周期刷新（随行/灵活包 365 天有效）",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "环球梯月付 ¥19 起（110GB），最高支持 1.2TB/月极客档，并设有 ¥39/30GB 永久备用包及 365 天按量包，优惠码 HQ66。",
+    "notFor": "购买 80GB 随行包或 400GB 灵活包时需注意 365 天有效期限制。",
+    "plans": [
+      {
+        "name": "环球学生套餐",
+        "traffic": "60GB / 月",
+        "price": "仅年付 ¥96.00 / 年",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "环球轻享",
+        "traffic": "110GB / 月",
+        "price": "月付 ¥19.00｜季付 ¥54.00｜半年 ¥102.00｜年付 ¥188.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "环球畅享",
+        "traffic": "200GB / 月",
+        "price": "月付 ¥29.00｜季付 ¥82.00｜半年 ¥156.00｜年付 ¥288.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "环球畅游",
+        "traffic": "280GB / 月",
+        "price": "月付 ¥39.00｜季付 ¥111.00｜半年 ¥210.00｜年付 ¥378.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "环球进阶",
+        "traffic": "420GB / 月",
+        "price": "月付 ¥52.00｜季付 ¥148.00｜半年 ¥280.00｜年付 ¥508.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "环球尊享",
+        "traffic": "600GB / 月",
+        "price": "月付 ¥69.00｜季付 ¥196.00｜半年 ¥372.00｜年付 ¥678.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "环球极客",
+        "traffic": "1200GB / 月",
+        "price": "月付 ¥128.00｜季付 ¥365.00｜半年 ¥690.00｜年付 ¥1250.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "环球备用包",
+        "traffic": "30GB 总量",
+        "price": "¥39.00",
+        "unitPrice": "¥1.30 / GB",
+        "rule": "永久有效"
+      },
+      {
+        "name": "环球随行包",
+        "traffic": "80GB 总量",
+        "price": "¥86.00",
+        "unitPrice": "¥1.08 / GB",
+        "rule": "自购买之日起 365 天内有效"
+      },
+      {
+        "name": "环球灵活包",
+        "traffic": "400GB 总量",
+        "price": "¥299.00",
+        "unitPrice": "¥0.75 / GB",
+        "rule": "自购买之日起 365 天内有效"
+      },
+      {
+        "name": "环球海量包",
+        "traffic": "1000GB 总量",
+        "price": "¥688.00",
+        "unitPrice": "¥0.69 / GB",
+        "rule": "长效不限时、无固定到期周期"
+      }
+    ],
+    "positioning": "极低备用门槛 · ¥39 永久 30GB + 1.2TB/月极客档",
+    "highlights": [
+      "全场最低门槛不限时包：¥39 即可入手 30GB 永久备用包",
+      "月付 ¥19 起给到 110GB，叠加 8 折券 HQ66 后约 ¥15.20",
+      "最高提供 1.2TB/月极客档与 1TB 长效海量包"
+    ],
+    "caveats": [
+      "80GB 随行包与 400GB 灵活包自购买起仅 365 天内有效，并非永久",
+      "学生套餐（¥96/年）不参与 HQ66 折扣"
+    ],
+    "customFaq": [
+      {
+        "q": "环球梯的按量包哪些是永久有效的？",
+        "a": "¥39 的 30GB 备用包和 ¥688 的 1TB 海量包无固定到期周期；80GB 随行包与 400GB 灵活包有效期为 365 天。"
+      },
+      {
+        "q": "环球梯优惠券 HQ66 区分大小写吗？",
+        "a": "建议严格按大写 HQ66 复制粘贴到结算页优惠码框。"
+      }
+    ]
+  },
+  {
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "affUrl": "https://zyrrz.liulianyunaff.com/#/?code=Y6A1M1MN",
+    "coupon": "ll88",
+    "couponNote": "8 折优惠券",
+    "iosCode": "lly",
+    "minMonthly": "¥24.00 / 月（140GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "¥99.00（100GB 不限时）",
+    "lineType": "品牌资料显示：多地区专线",
+    "deviceLimit": "待核验（以官网结算页为准）",
+    "resetRule": "每 30 天刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "榴莲云月付起步 140GB/¥24，提供最高 800GB/月大流量档位与 100GB/500GB 终身不限时防腐榴莲包，支持 8 折券 ll88。",
+    "notFor": "不适合月流量需求低于 100GB 且只想按月付费的极轻度用户。",
+    "plans": [
+      {
+        "name": "金枕小包·年付特惠版",
+        "traffic": "60GB / 月（每30天刷新）",
+        "price": "仅年付 ¥96.00 / 年（约 ¥8/月）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "小榴莲",
+        "traffic": "140GB / 月",
+        "price": "月付 ¥24.00｜季付 ¥65.00｜半年 ¥122.00｜年付 ¥230.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "好榴莲",
+        "traffic": "260GB / 月",
+        "price": "月付 ¥40.00｜季付 ¥108.00｜半年 ¥204.00｜年付 ¥384.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "猫山王",
+        "traffic": "420GB / 月",
+        "price": "月付 ¥60.00｜季付 ¥162.00｜半年 ¥306.00｜年付 ¥576.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "大黑刺",
+        "traffic": "800GB / 月",
+        "price": "月付 ¥100.00｜季付 ¥270.00｜半年 ¥510.00｜年付 ¥960.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "防腐小榴莲",
+        "traffic": "100GB 总量",
+        "price": "¥99.00",
+        "unitPrice": "¥0.99 / GB",
+        "rule": "终身不限时，用完为止"
+      },
+      {
+        "name": "防腐大榴莲",
+        "traffic": "500GB 总量",
+        "price": "¥498.00",
+        "unitPrice": "¥1.00 / GB",
+        "rule": "终身不限时，用完为止"
+      }
+    ],
+    "positioning": "大流量周期档 · 最高 800GB/月 + 防腐不限时包",
+    "highlights": [
+      "入门月付即给到 140GB（¥24.00），叠加 8 折券 ll88 后约 ¥19.20",
+      "重度用户可选大黑刺 800GB/月，适合 4K 流媒体与大文件同步",
+      "防腐小榴莲 ¥99/100GB 终身不限时，单价 ¥0.99/GB"
+    ],
+    "caveats": [
+      "月付门槛为 ¥24，略高于 ¥19 档位入门机场",
+      "年付特惠金枕小包（¥96/年）不参与 8 折优惠"
+    ],
+    "customFaq": [
+      {
+        "q": "榴莲云的防腐小榴莲真的终身有效吗？",
+        "a": "是的，品牌资料显示防腐小榴莲（100GB）与防腐大榴莲（500GB）均为终身不限时，用完为止。"
+      },
+      {
+        "q": "榴莲云适合什么流量需求的人？",
+        "a": "140GB 起步非常适合日常看 1080P/4K 视频的家庭或个人主力使用。"
+      }
+    ]
+  },
+  {
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "affUrl": "https://fugui0077.yunjiexianaff.com/#/?code=FVkiFyAx",
+    "coupon": "yjx888",
+    "couponNote": "8 折优惠券",
+    "iosCode": "yjx",
+    "minMonthly": "¥19.88 / 月（100GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "¥48.88（50GB 不限时）",
+    "lineType": "品牌资料显示：多线中转",
+    "deviceLimit": "待核验（以官网结算页为准）",
+    "resetRule": "按月重置",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "云界线提供 ¥19.88/月起周期套餐与 50GB~500GB 四档不限时流量包，支持 8 折优惠码 yjx888，适合轻量备用与日常使用。",
+    "notFor": "不适合需要 1TB 以上超大月度流量的重度下载用户。",
+    "plans": [
+      {
+        "name": "云界线-年付特惠版",
+        "traffic": "60GB / 月（按月重置）",
+        "price": "仅年付 ¥96.00 / 年（约 ¥8/月）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "云界线·性价包",
+        "traffic": "100GB / 月",
+        "price": "月付 ¥19.88｜季付 ¥52.00｜半年 ¥108.00｜年付 ¥212.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "云界线·基础包",
+        "traffic": "150GB / 月",
+        "price": "月付 ¥24.88｜季付 ¥66.00｜半年 ¥138.00｜年付 ¥268.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "云界线·进阶包",
+        "traffic": "300GB / 月",
+        "price": "月付 ¥38.88｜季付 ¥108.00｜半年 ¥216.00｜年付 ¥384.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "云界线·旗舰包",
+        "traffic": "520GB / 月",
+        "price": "月付 ¥68.88｜季付 ¥190.00｜半年 ¥364.00｜年付 ¥678.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "50G 不限时流量包",
+        "traffic": "50GB 总量",
+        "price": "¥48.88",
+        "unitPrice": "¥0.98 / GB",
+        "rule": "不限时，用完即止"
+      },
+      {
+        "name": "100G 不限时流量包",
+        "traffic": "100GB 总量",
+        "price": "¥98.88",
+        "unitPrice": "¥0.99 / GB",
+        "rule": "不限时，用完即止"
+      },
+      {
+        "name": "200G 一次性流量包",
+        "traffic": "200GB 总量",
+        "price": "¥199.00",
+        "unitPrice": "¥1.00 / GB",
+        "rule": "不限时，用完即止"
+      },
+      {
+        "name": "尊享不限时包 (500G)",
+        "traffic": "500GB 总量",
+        "price": "¥499.00",
+        "unitPrice": "¥1.00 / GB",
+        "rule": "永久有效，用完为止"
+      }
+    ],
+    "positioning": "轻量备用首选 · 50GB/100GB/200GB/500GB 四档不限时",
+    "highlights": [
+      "提供 ¥48.88/50GB 超小额不限时包，试错与备用成本极低",
+      "周期套餐使用 8 折券 yjx888 后月付约 ¥15.90（100GB）",
+      "全档位按月重置，规则清晰"
+    ],
+    "caveats": [
+      "最高月付档为 520GB，无 1TB 以上超大流量套餐"
+    ],
+    "customFaq": [
+      {
+        "q": "云界线 50G 不限时包适合谁？",
+        "a": "适合平时只查资料、收发邮件或已有主力机场需要一条备用线路的用户。"
+      },
+      {
+        "q": "云界线年付特惠版能用 yjx888 吗？",
+        "a": "年付特惠版（¥96/年）为固定活动价，通常不再叠加优惠券。"
+      }
+    ]
+  },
+  {
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "affUrl": "https://fugui0077.shandianshuaff.com/#/?code=KSByEAn9",
+    "coupon": "sd88",
+    "couponNote": "8 折优惠券（仅限月付）",
+    "iosCode": "sds",
+    "minMonthly": "¥19.88 / 月（100GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "¥198.00（200GB 不限时）",
+    "lineType": "品牌资料显示：专线中转",
+    "deviceLimit": "待核验（以官网结算页为准）",
+    "resetRule": "每 30 天重置",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "闪电鼠提供 ¥96/年小包、¥19.88/月起四档周期套餐及 200GB/500GB 专线独享不限时包，月付可用 8 折券 sd88。",
+    "notFor": "不适合寻找 100GB 以下超小额不限时备用包的用户。",
+    "plans": [
+      {
+        "name": "限时钜惠小包",
+        "traffic": "60GB / 月（每30天刷新）",
+        "price": "仅年付 ¥96.00 / 年（约 ¥8/月）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "闪电鼠·性价版",
+        "traffic": "100GB / 月（每30天重置）",
+        "price": "月付 ¥19.88｜季付 ¥54.00｜半年 ¥101.00｜年付 ¥188.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "闪电鼠·进阶版",
+        "traffic": "150GB / 月（每30天重置）",
+        "price": "月付 ¥24.88｜季付 ¥67.00｜半年 ¥127.00｜年付 ¥238.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "闪电鼠·疾速版",
+        "traffic": "250GB / 月（每30天重置）",
+        "price": "月付 ¥38.88｜季付 ¥108.00｜半年 ¥204.00｜年付 ¥384.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "闪电鼠·雷霆版",
+        "traffic": "500GB / 月（每30天重置）",
+        "price": "月付 ¥68.88｜季付 ¥189.00｜半年 ¥357.00｜年付 ¥672.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "闪电鼠·专线独享 200G",
+        "traffic": "200GB 总量",
+        "price": "¥198.00",
+        "unitPrice": "¥0.99 / GB",
+        "rule": "一次性/不按月重置"
+      },
+      {
+        "name": "闪电鼠·专线独享 500G",
+        "traffic": "500GB 总量",
+        "price": "¥468.00",
+        "unitPrice": "¥0.94 / GB",
+        "rule": "一次性/不按月重置"
+      }
+    ],
+    "positioning": "专线中转定位 · ¥19.88/月起 + 专线独享不限时包",
+    "highlights": [
+      "性价版月付 ¥19.88（100GB），叠加 8 折券 sd88 约 ¥15.90",
+      "提供 200GB（¥198）与 500GB（¥468）专线独享不限时流量包",
+      "iOS 识别码 sds，全周期档位均支持每 30 天重置"
+    ],
+    "caveats": [
+      "8 折券 sd88 仅限月付使用",
+      "无 100GB 以下小额不限时备用包，最低 ¥198 起步"
+    ],
+    "customFaq": [
+      {
+        "q": "闪电鼠的专线独享 200G 和普通月付有什么区别？",
+        "a": "200G 专线独享为一次性不按月重置流量包，适合出差或低频备用；每天高强度使用建议选月付档。"
+      },
+      {
+        "q": "闪电鼠 sd88 优惠码怎么用？",
+        "a": "选择月付套餐（如性价版或进阶版）在结算页输入 sd88 即可立减 20%。"
+      }
+    ]
+  },
+  {
+    "slug": "jilianyun",
+    "name": "极连云",
+    "affUrl": "https://haozevpn.jlyvipaff.com/#/?code=hoh0D6cM",
+    "coupon": "待核验",
+    "couponNote": "以官网结算页为准",
+    "iosCode": "待核验",
+    "minMonthly": "待核验",
+    "annualEntry": "待核验",
+    "onetimeMin": "待核验",
+    "lineType": "待核验",
+    "deviceLimit": "待核验",
+    "resetRule": "待核验",
+    "dataStatus": "unverified",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "极连云目前仅收录官方直达入口，具体套餐价格、流量配额与优惠码待进一步核验。",
+    "notFor": "当前公开资费信息尚待核验，建议访问官网确认最新套餐后再下单。",
+    "plans": [],
+    "onetimePlans": [],
+    "positioning": "待核验档案 · 仅收录官方直达入口",
+    "highlights": [
+      "已收录官方直达注册与登录入口",
+      "待后续补充完整套餐价格与优惠规则"
+    ],
+    "caveats": [
+      "当前公开资费与流量配额尚待核验，切勿盲目下单年付"
+    ],
+    "customFaq": [
+      {
+        "q": "为什么极连云没有显示具体价格？",
+        "a": "本站坚持只写查得到的参数，未核验到完整公开套餐前统一标注待核验，请以官网为准。"
+      }
+    ]
+  },
+  {
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "affUrl": "https://j98j.gsyvipaff.com/#/?code=9506F5Sq",
+    "coupon": "暂无公开优惠码",
+    "couponNote": "官网直购",
+    "iosCode": "待核验",
+    "minMonthly": "¥25.00 / 月（168GB）",
+    "annualEntry": "¥99.00 / 年（69GB/月）",
+    "onetimeMin": "¥147.00（247GB 永久不过期）",
+    "lineType": "品牌资料显示：全节点 x1 倍率，支持定制静态原生家宽 IP",
+    "deviceLimit": "不限设备",
+    "resetRule": "购买日起每 30 天刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "光速云主打全节点 1x 倍率与不限设备，包含 ¥147/247GB 永久不限时套餐、¥99/年轻量版及 ¥25/月起 168GB 周期档。",
+    "notFor": "247GB 永久包与 ¥99/年轻量版均不参与任何折扣活动。",
+    "plans": [
+      {
+        "name": "光速云·轻量B版",
+        "traffic": "69GB / 月",
+        "price": "¥99.00 / 年（购买日起每30天刷新）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "光速云·极速A版",
+        "traffic": "168GB / 月",
+        "price": "月付 ¥25｜季付 ¥74｜半年 ¥94｜年付 ¥179",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "光速云·流光C版",
+        "traffic": "268GB / 月",
+        "price": "月付 ¥34｜季付 ¥96｜半年 ¥147｜年付 ¥249",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "光速云·量子B版",
+        "traffic": "568GB / 月",
+        "price": "月付 ¥68｜季付 ¥198｜半年 ¥375｜年付 ¥667",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "光速云·无界A版",
+        "traffic": "938GB / 月",
+        "price": "月付 ¥138｜季付 ¥398｜半年 ¥567｜年付 ¥998",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "光速云·定制套餐",
+        "traffic": "500GB / 月",
+        "price": "月付 ¥680（纯净静态原生家宽 IP）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      }
+    ],
+    "onetimePlans": [
+      {
+        "name": "致敬斯诺克147永久C套餐",
+        "traffic": "247GB 总量",
+        "price": "¥147.00",
+        "unitPrice": "¥0.60 / GB",
+        "rule": "永久不过期，全节点 x1，不限设备，不打折"
+      }
+    ],
+    "positioning": "1x 倍率不限设备 · ¥147/247GB 永久包 + 原生家宽定制",
+    "highlights": [
+      "全节点 1x 倍率且不限设备数，多人/多端共用不心疼流量",
+      "247GB 永久不过期套餐仅需 ¥147，折合 ¥0.60/GB 性价比极高",
+      "提供 ¥680/月纯净静态原生家宽 IP 定制方案"
+    ],
+    "caveats": [
+      "无公开 8 折优惠码，147 永久包与 ¥99 年付版均不打折"
+    ],
+    "customFaq": [
+      {
+        "q": "光速云的 1x 倍率是什么意思？",
+        "a": "使用任何节点消耗 1GB 流量就只扣除 1GB 套餐额度，不会出现 2 倍或 3 倍扣费。"
+      },
+      {
+        "q": "光速云 147 永久C套餐有时间限制吗？",
+        "a": "没有时间限制，247GB 流量永久不过期且不限设备。"
+      }
+    ]
+  },
+  {
+    "slug": "lingdongyun",
+    "name": "灵动云",
+    "affUrl": "https://fugui.lingdongaff.com/#/?code=lyfEXnqR",
+    "coupon": "暂无公开优惠码",
+    "couponNote": "官网直购",
+    "iosCode": "待核验",
+    "minMonthly": "¥20.00 / 月（100GB）",
+    "annualEntry": "¥99.00 / 年（70GB/月）",
+    "onetimeMin": "暂无",
+    "lineType": "品牌资料显示：支持独立带宽专属公网 IP 定制",
+    "deviceLimit": "不限设备",
+    "resetRule": "每 30 天刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "灵动云提供 ¥99/年穿云版（70GB/月）与 ¥20/月起拂风、驭浪、破晓、凌霄套餐，每 30 天刷新且不限速、不限设备。",
+    "notFor": "暂无不限时按量包，极低频备用用户可对比其他支持按量包的站点。",
+    "plans": [
+      {
+        "name": "灵动·穿云",
+        "traffic": "70GB / 月",
+        "price": "¥99.00 / 年（每30天刷新，不限速，不限设备）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "灵动·拂风",
+        "traffic": "100GB / 月",
+        "price": "月付 ¥20｜季付 ¥57｜半年 ¥108｜年付 ¥204",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "traffic": "300GB / 月",
+        "price": "月付 ¥50｜季付 ¥142.50｜半年 ¥270｜年付 ¥510",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "灵动·破晓",
+        "traffic": "700GB / 月",
+        "price": "月付 ¥100｜季付 ¥285｜半年 ¥540｜年付 ¥1020",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "traffic": "1.5TB / 月",
+        "price": "月付 ¥180｜季付 ¥513｜半年 ¥972｜年付 ¥1836",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "至尊私人定制",
+        "traffic": "500GB / 月",
+        "price": "月付 ¥680（独立带宽、专属公网 IP）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      }
+    ],
+    "onetimePlans": [],
+    "positioning": "¥20 月付门槛 · 每 30 天刷新 + 不限速不限设备",
+    "highlights": [
+      "拂风版月付仅 ¥20（100GB），入门成本友好",
+      "穿云年付版 ¥99/年提供 70GB/月，比同类 ¥96/60GB 多 10GB",
+      "全系不限速、不限设备"
+    ],
+    "caveats": [
+      "暂无一次性不限时流量包"
+    ],
+    "customFaq": [
+      {
+        "q": "灵动云穿云版是自然月 1 号重置吗？",
+        "a": "不是，穿云版为购买日起每 30 天自动刷新 70GB 流量。"
+      }
+    ]
+  },
+  {
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "affUrl": "https://hz.ladderaff.com/#/?code=oPXkik7l",
+    "coupon": "暂无公开优惠码",
+    "couponNote": "官网直购",
+    "iosCode": "待核验",
+    "minMonthly": "¥25.00 / 月（125GB）",
+    "annualEntry": "¥89.00 / 年（60GB/月）",
+    "onetimeMin": "暂无",
+    "lineType": "品牌资料显示：1x 倍率，支持独享专线定制",
+    "deviceLimit": "不限设备",
+    "resetRule": "自动刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "梯子云提供全场低门槛 ¥89/年保活方案（60GB/月，约 ¥7.42/月），月付 ¥25 起（125GB），全系不限设备。",
+    "notFor": "暂无不限时按量包。",
+    "plans": [
+      {
+        "name": "天梯随行·年度保活方案",
+        "traffic": "60GB / 月",
+        "price": "¥89.00 / 年（约 ¥7.42/月，不限设备）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "初阶网络·基础视界",
+        "traffic": "125GB / 月",
+        "price": "月付 ¥25｜季付 ¥71.25｜半年 ¥135｜年付 ¥255",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "中阶加速·极清多线",
+        "traffic": "350GB / 月",
+        "price": "月付 ¥60｜季付 ¥171｜半年 ¥324｜年付 ¥612",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "高阶专线·全球智联",
+        "traffic": "750GB / 月",
+        "price": "月付 ¥110｜季付 ¥313.50｜半年 ¥594｜年付 ¥1122",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "顶阶商业·全球骨干",
+        "traffic": "1.6TB / 月",
+        "price": "月付 ¥190｜季付 ¥541.50｜半年 ¥1026｜年付 ¥1938",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "云端独享·私人定制专线",
+        "traffic": "500GB / 月",
+        "price": "月付 ¥680（独立带宽、独享公网 IP）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      }
+    ],
+    "onetimePlans": [],
+    "positioning": "全场最低年付保活 · ¥89/年（60GB/月，约 ¥7.42/月）",
+    "highlights": [
+      "天梯随行年度保活方案仅 ¥89/年，折合每月仅 ¥7.42",
+      "全系不限设备，初阶 125GB/月仅 ¥25 且 1x 倍率",
+      "支持最高 1.6TB/月全球骨干与 ¥680 独享专线"
+    ],
+    "caveats": [
+      "暂无一次性不限时按量包"
+    ],
+    "customFaq": [
+      {
+        "q": "梯子云 ¥89 年付保活方案会限设备吗？",
+        "a": "不会，品牌资料显示全系均不限设备。"
+      }
+    ]
+  },
+  {
+    "slug": "shanyue",
+    "name": "闪跃",
+    "affUrl": "https://fugui0077.flashleapaff.com/#/?code=BrzXbgLG",
+    "coupon": "暂无公开优惠码",
+    "couponNote": "官网直购",
+    "iosCode": "待核验",
+    "minMonthly": "¥24.00 / 月（150GB）",
+    "annualEntry": "¥96.00 / 年（60GB/月）",
+    "onetimeMin": "暂无",
+    "lineType": "品牌资料显示：所有节点 x1 倍率",
+    "deviceLimit": "待核验",
+    "resetRule": "按周期刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "闪跃提供 ¥96/年（60GB/月）与 ¥180/年（120GB/月）两档高性价比年付包，月付 ¥24 起（150GB），所有节点 1x 倍率。",
+    "notFor": "暂无不限时流量包。",
+    "plans": [
+      {
+        "name": "闪跃年付版",
+        "traffic": "60GB / 月",
+        "price": "¥96.00 / 年（约 ¥8/月，x1 倍率）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "闪跃年付版（高）",
+        "traffic": "120GB / 月",
+        "price": "¥180.00 / 年（约 ¥15/月，x1 倍率）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "闪动 (Flicker)",
+        "traffic": "150GB / 月",
+        "price": "月付 ¥24｜季付 ¥64｜半年 ¥122｜年付 ¥230",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "飞跃 (Leap)",
+        "traffic": "300GB / 月",
+        "price": "月付 ¥44｜季付 ¥118｜半年 ¥224｜年付 ¥422",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "瞬移 (Teleport)",
+        "traffic": "600GB / 月",
+        "price": "月付 ¥84｜季付 ¥226｜半年 ¥428｜年付 ¥806",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "跃迁 (Warp)",
+        "traffic": "1.0TB / 月",
+        "price": "月付 ¥134｜季付 ¥369｜半年 ¥698｜年付 ¥1315",
+        "resetPack": "待核验",
+        "discountEligible": true
+      }
+    ],
+    "onetimePlans": [],
+    "positioning": "双档年付小包 · ¥96/60GB 与 ¥180/120GB + 全节点 1x 倍率",
+    "highlights": [
+      "提供 ¥96/年（60GB/月）与 ¥180/年（120GB/月）两档年付选择",
+      "所有节点统一 1x 倍率，流量计算透明",
+      "闪动入门版月付 ¥24 给到 150GB"
+    ],
+    "caveats": [
+      "暂无不限时流量包，也未明确标注并发设备数上限"
+    ],
+    "customFaq": [
+      {
+        "q": "闪跃两档年付版有什么区别？",
+        "a": "¥96/年每月 60GB，¥180/年每月 120GB，均享受全节点 1x 倍率。"
+      }
+    ]
+  },
+  {
+    "slug": "feiv",
+    "name": "飞V (FlyV)",
+    "affUrl": "https://cola.flyvaff.com/#/register/?code=gxmUajhy",
+    "coupon": "暂无公开优惠码",
+    "couponNote": "官网直购",
+    "iosCode": "待核验",
+    "minMonthly": "¥25.00 / 月（150GB）",
+    "annualEntry": "¥99.00 / 年（65GB/月）",
+    "onetimeMin": "暂无",
+    "lineType": "品牌资料显示：支持原生 IP 独享黄金专线",
+    "deviceLimit": "不限设备",
+    "resetRule": "按周期刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "飞V（FlyV）提供 ¥99/年轻量版（65GB/月）及 ¥25/月起 150GB~1.8TB 多档方案，全系不限速、不限设备。",
+    "notFor": "暂无一次性不限时按量包，适合有稳定月度使用习惯的用户。",
+    "plans": [
+      {
+        "name": "年付标准轻量版",
+        "traffic": "65GB / 月",
+        "price": "¥99.00 / 年（不限速，不限设备）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "入门方案",
+        "traffic": "150GB / 月",
+        "price": "月付 ¥25｜季付 ¥71.25｜半年 ¥135｜年付 ¥255",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "进阶方案",
+        "traffic": "380GB / 月",
+        "price": "月付 ¥50｜季付 ¥142.50｜半年 ¥270｜年付 ¥510",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "高端方案",
+        "traffic": "800GB / 月",
+        "price": "月付 ¥110｜季付 ¥313.50｜半年 ¥594｜年付 ¥1122",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "商业方案",
+        "traffic": "1.8TB / 月",
+        "price": "月付 ¥190｜季付 ¥541.50｜半年 ¥1026｜年付 ¥1938",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "原生IP·独享黄金专线",
+        "traffic": "500GB / 月",
+        "price": "月付 ¥680",
+        "resetPack": "待核验",
+        "discountEligible": false
+      }
+    ],
+    "onetimePlans": [],
+    "positioning": "不限速不限设备 · 150GB~1.8TB 商业级大流量梯队",
+    "highlights": [
+      "全系不限速、不限设备，入门即 150GB/月（¥25）",
+      "年付标准轻量版 ¥99/年（65GB/月），适合轻量保活",
+      "支持 ¥680/月原生 IP 独享黄金专线"
+    ],
+    "caveats": [
+      "暂无一次性不限时按量包，也无公开折扣码"
+    ],
+    "customFaq": [
+      {
+        "q": "飞V 适合多设备家庭或工作室吗？",
+        "a": "适合，全系标注不限速且不限设备，最高提供 1.8TB/月商业方案。"
+      }
+    ]
+  },
+  {
+    "slug": "muguangjiasu",
+    "name": "暮光加速",
+    "affUrl": "https://njn.twilightaff.com/#/?code=2bnmMa6o",
+    "coupon": "mm88",
+    "couponNote": "新人 8 折优惠",
+    "iosCode": "mgjs",
+    "minMonthly": "¥20.00 / 月（120GB）",
+    "annualEntry": "¥109.00 / 年（70GB/月）",
+    "onetimeMin": "暂无",
+    "lineType": "品牌资料显示：x1 倍率，支持独立公网 IP 定制",
+    "deviceLimit": "不限设备",
+    "resetRule": "购买日起每 30 天刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "暮光加速新人可用 8 折券 mm88，月付 ¥20 起（120GB/月），年付轻量版 ¥109/年（70GB/月），全系 1x 倍率且不限设备。",
+    "notFor": "暂无不限时按量包。",
+    "plans": [
+      {
+        "name": "暮光·年付轻量版",
+        "traffic": "70GB / 月",
+        "price": "¥109.00 / 年（每30天刷新，x1 倍率）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "暮光·基础版",
+        "traffic": "120GB / 月",
+        "price": "月付 ¥20｜季付 ¥57｜半年 ¥103｜年付 ¥204",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "暮光·标准版",
+        "traffic": "240GB / 月",
+        "price": "月付 ¥40｜季付 ¥114｜半年 ¥216｜年付 ¥408",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "暮光·旗舰版",
+        "traffic": "700GB / 月",
+        "price": "月付 ¥100｜季付 ¥285｜半年 ¥540｜年付 ¥1020",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "暮光·至尊版",
+        "traffic": "1.5TB / 月",
+        "price": "月付 ¥180｜季付 ¥513｜半年 ¥972｜年付 ¥1836",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "独享私人定制节点",
+        "traffic": "500GB / 月",
+        "price": "月付 ¥680（独立带宽、独立公网 IP）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      }
+    ],
+    "onetimePlans": [],
+    "positioning": "新人 8 折 + 1x 倍率 · ¥20/月起（120GB）不限设备",
+    "highlights": [
+      "使用新人 8 折券 mm88 后，基础版（120GB/月）首单仅 ¥16",
+      "全系 1x 倍率且不限设备，iOS 识别码 mgjs",
+      "年付轻量版 ¥109/年提供 70GB/月"
+    ],
+    "caveats": [
+      "暂无一次性不限时流量包"
+    ],
+    "customFaq": [
+      {
+        "q": "暮光加速优惠码 mm88 怎么用？",
+        "a": "新人下单基础版/标准版等周期套餐时输入 mm88 即可享受 8 折优惠。"
+      }
+    ]
+  },
+  {
+    "slug": "wavenet",
+    "name": "WaveNet",
+    "affUrl": "https://sa.wavenetaff.com/#/?code=S0kSlULT",
+    "coupon": "待核验",
+    "couponNote": "以官网结算页为准",
+    "iosCode": "待核验",
+    "minMonthly": "待核验",
+    "annualEntry": "待核验",
+    "onetimeMin": "待核验",
+    "lineType": "待核验",
+    "deviceLimit": "待核验",
+    "resetRule": "待核验",
+    "dataStatus": "unverified",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "WaveNet 目前已收录官方入口链接，具体周期套餐价格、流量配额与优惠券信息待核验。",
+    "notFor": "当前公开资费信息尚待核验，建议访问官网确认最新套餐后再下单。",
+    "plans": [],
+    "onetimePlans": [],
+    "positioning": "待核验档案 · 仅收录官方直达入口",
+    "highlights": [
+      "已收录 WaveNet 官方直达入口",
+      "待后续核验完整套餐资费与优惠活动"
+    ],
+    "caveats": [
+      "当前公开资费信息尚待核验，建议先访问官网确认"
+    ],
+    "customFaq": [
+      {
+        "q": "WaveNet 何时会更新具体套餐价格？",
+        "a": "待核验到官网完整公开资费后将第一时间同步更新。"
+      }
+    ]
+  },
+  {
+    "slug": "yinxingren",
+    "name": "隐形人",
+    "affUrl": "https://lw.invisibleaff.com/#/?code=q3MyIwlR",
+    "coupon": "暂无公开优惠码",
+    "couponNote": "官网直购",
+    "iosCode": "待核验",
+    "minMonthly": "¥24.00 / 月（144GB）",
+    "annualEntry": "¥109.00 / 年（80GB/月）",
+    "onetimeMin": "暂无",
+    "lineType": "品牌资料显示：1x 倍率，支持独立带宽定制",
+    "deviceLimit": "不限设备",
+    "resetRule": "购买日起每 30 天刷新",
+    "dataStatus": "vendor",
+    "publishStatus": "published",
+    "verifiedDate": "2026-12-07",
+    "summary": "隐形人全系不限设备且主打 1x 倍率，年付 ¥109 起（80GB/月），月付 ¥24 起（144GB/月），最高支持 1.6TB/月。",
+    "notFor": "暂无一次性不限时按量包。",
+    "plans": [
+      {
+        "name": "星耀风暴 365天不熄",
+        "traffic": "80GB / 月",
+        "price": "¥109.00 / 年（约 ¥9.08/月，每30天刷新）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      },
+      {
+        "name": "白银纪元",
+        "traffic": "144GB / 月",
+        "price": "月付 ¥24｜季付 ¥68.40｜半年 ¥129.60｜年付 ¥244.80",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "黄金序列",
+        "traffic": "360GB / 月",
+        "price": "月付 ¥48｜季付 ¥136.80｜半年 ¥259.20｜年付 ¥489.60",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "铂金至臻",
+        "traffic": "750GB / 月",
+        "price": "月付 ¥105｜季付 ¥299.25｜半年 ¥567.00｜年付 ¥1071.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "钻石穹顶",
+        "traffic": "1.6TB / 月",
+        "price": "月付 ¥185｜季付 ¥527.25｜半年 ¥999.00｜年付 ¥1887.00",
+        "resetPack": "待核验",
+        "discountEligible": true
+      },
+      {
+        "name": "王者定制版",
+        "traffic": "500GB / 月",
+        "price": "月付 ¥680（独立带宽）",
+        "resetPack": "待核验",
+        "discountEligible": false
+      }
+    ],
+    "onetimePlans": [],
+    "positioning": "1x 倍率不限设备 · 80GB/月年付 + 最高 1.6TB 钻石穹顶",
+    "highlights": [
+      "星耀风暴年付 ¥109/年给到 80GB/月（约 ¥9.08/月）",
+      "白银/黄金/铂金全系 1x 倍率且不限设备",
+      "最高支持 1.6TB/月钻石穹顶与独立带宽定制"
+    ],
+    "caveats": [
+      "暂无一次性不限时流量包"
+    ],
+    "customFaq": [
+      {
+        "q": "隐形人白银纪元适合日常使用吗？",
+        "a": "¥24/月提供 144GB 且 1x 倍率不限设备，足够绝大多数个人用户日常使用。"
+      }
+    ]
+  }
+]

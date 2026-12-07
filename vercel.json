@@ -1,0 +1,81 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/go/shenxingjiasu",
+      "destination": "https://wuhan01.shenxingaff.com/#/?code=WUQMrgI8",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/dalaoyun",
+      "destination": "https://fugui0077.dalaoyunaff.com/#/?code=Wpfk4XD5",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/huanquti",
+      "destination": "https://fugui0077.huanqiutiaff.com/#/?code=rJyQn4xG",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/liulianyun",
+      "destination": "https://zyrrz.liulianyunaff.com/#/?code=Y6A1M1MN",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/yunjiexian",
+      "destination": "https://fugui0077.yunjiexianaff.com/#/?code=FVkiFyAx",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/shandianshu",
+      "destination": "https://fugui0077.shandianshuaff.com/#/?code=KSByEAn9",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/jilianyun",
+      "destination": "https://haozevpn.jlyvipaff.com/#/?code=hoh0D6cM",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/guangsuyun",
+      "destination": "https://j98j.gsyvipaff.com/#/?code=9506F5Sq",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/lingdongyun",
+      "destination": "https://fugui.lingdongaff.com/#/?code=lyfEXnqR",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/tiziyun",
+      "destination": "https://hz.ladderaff.com/#/?code=oPXkik7l",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/shanyue",
+      "destination": "https://fugui0077.flashleapaff.com/#/?code=BrzXbgLG",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/feiv",
+      "destination": "https://cola.flyvaff.com/#/register/?code=gxmUajhy",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/muguangjiasu",
+      "destination": "https://njn.twilightaff.com/#/?code=2bnmMa6o",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/wavenet",
+      "destination": "https://sa.wavenetaff.com/#/?code=S0kSlULT",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/yinxingren",
+      "destination": "https://lw.invisibleaff.com/#/?code=q3MyIwlR",
+      "statusCode": 302
+    }
+  ]
+}
